@@ -1,0 +1,16 @@
+PUBLIC DATASET
+- cleaned_public_dataset.csv
+- SOURCE.txt
+
+PRIVATE DATASET
+- app_usage_source.csv
+- daily_metrics_source.csv
+
+KAGGLE - ML/DL MODELS
+- README.txt (no Kaggle model/notebook was supplied; add its source URL and license if selected)
+
+GITHUB - ML/DL MODELS
+- 08_train_linear_regression.py
+- 09_train_random_forest.py
+- 10_train_gradient_boosting.py
+- 11_compare_models.py
